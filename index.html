@@ -1,0 +1,1129 @@
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+<!DOCTYPE html>
+<html lang="nl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zuyd Sittard — Opleiding Vergelijker</title>
+  <meta name="description" content="Vergelijk de HBO-opleidingen Facility Management, Bedrijfskunde en Commerciële Economie aan Zuyd Hogeschool op carrière, salaris en toelating.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <svg class="logo-svg" viewBox="0 0 48 48" fill="none" aria-label="Zuyd Vergelijker" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="18" height="18" rx="3" fill="var(--color-primary)" opacity="0.9"/>
+          <rect x="26" y="4" width="18" height="18" rx="3" fill="var(--color-gold)" opacity="0.85"/>
+          <rect x="4" y="26" width="18" height="18" rx="3" fill="var(--color-blue)" opacity="0.85"/>
+          <rect x="26" y="26" width="18" height="18" rx="3" fill="var(--color-surface-dynamic)" stroke="var(--color-border)" stroke-width="1.5"/>
+          <path d="M30 35l4 4 8-8" stroke="var(--color-primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Zuyd<strong>Vergelijker</strong></span>
+      </div>
+      <nav class="header-nav" aria-label="Paginanavigatie">
+        <a href="#keuzehulp" class="nav-link nav-link-quiz">Keuzehulp</a>
+        <a href="#vergelijking" class="nav-link">Vergelijking</a>
+        <a href="#filters" class="nav-link">Filters</a>
+        <a href="#detail" class="nav-link">Detail</a>
+      </nav>
+      <button class="theme-toggle" data-theme-toggle aria-label="Schakel naar donker thema">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-inner">
+      <div class="hero-badge">Zuyd Hogeschool · Sittard & Heerlen</div>
+      <h1 id="hero-heading" class="hero-title">Welke opleiding<br><em>past bij jou?</em></h1>
+      <p class="hero-sub">Vergelijk Facility Management, Bedrijfskunde en Commerciële Economie op carrière, salaris, toelating en meer — interactief en overzichtelijk.</p>
+      <div class="hero-cta-row">
+        <a href="#vergelijking" class="btn btn-primary">Bekijk vergelijking</a>
+        <a href="#filters" class="btn btn-ghost">Filter op jouw wensen</a>
+      </div>
+    </div>
+    <div class="hero-cards-preview" aria-hidden="true">
+      <div class="preview-card preview-fm">
+        <span class="preview-tag">FM</span>
+        <span class="preview-label">Facility Management</span>
+      </div>
+      <div class="preview-card preview-bk">
+        <span class="preview-tag">BK</span>
+        <span class="preview-label">Bedrijfskunde</span>
+      </div>
+      <div class="preview-card preview-ce">
+        <span class="preview-tag">CE</span>
+        <span class="preview-label">Commerciële Economie</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER PANEL -->
+  <section class="filter-section" id="filters" aria-labelledby="filter-heading">
+    <div class="container">
+      <h2 id="filter-heading" class="section-title">Filter op jouw situatie</h2>
+      <p class="section-sub">Pas de filters aan om te zien welke opleiding het beste aansluit bij jouw achtergrond en ambities.</p>
+
+      <div class="filter-grid">
+
+        <div class="filter-group">
+          <label class="filter-label" for="filter-diploma">Vooropleiding</label>
+          <div class="filter-chips" id="filter-diploma" role="group" aria-label="Filter op vooropleiding">
+            <button class="chip active" data-filter="diploma" data-value="all">Alles</button>
+            <button class="chip" data-filter="diploma" data-value="havo">Havo</button>
+            <button class="chip" data-filter="diploma" data-value="vwo">Vwo</button>
+            <button class="chip" data-filter="diploma" data-value="mbo">Mbo niveau 4</button>
+            <button class="chip" data-filter="diploma" data-value="21plus">21+ toelatingstest</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="filter-salaris">Salarisrange (gemiddeld)</label>
+          <div class="filter-chips" id="filter-salaris" role="group" aria-label="Filter op salaris">
+            <button class="chip active" data-filter="salaris" data-value="all">Alles</button>
+            <button class="chip" data-filter="salaris" data-value="2500-3200">€2.500 – €3.200</button>
+            <button class="chip" data-filter="salaris" data-value="3200-3800">€3.200 – €3.800</button>
+            <button class="chip" data-filter="salaris" data-value="3800plus">€3.800+</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="filter-carriere">Carrièredomein</label>
+          <div class="filter-chips" id="filter-carriere" role="group" aria-label="Filter op carrièredomein">
+            <button class="chip active" data-filter="carriere" data-value="all">Alles</button>
+            <button class="chip" data-filter="carriere" data-value="management">Management</button>
+            <button class="chip" data-filter="carriere" data-value="commercieel">Commercieel / Sales</button>
+            <button class="chip" data-filter="carriere" data-value="vastgoed">Vastgoed / Gebouwen</button>
+            <button class="chip" data-filter="carriere" data-value="events">Events / Hospitality</button>
+            <button class="chip" data-filter="carriere" data-value="marketing">Marketing</button>
+            <button class="chip" data-filter="carriere" data-value="consultancy">Consultancy / Advies</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="filter-studievorm">Studievorm</label>
+          <div class="filter-chips" id="filter-studievorm" role="group" aria-label="Filter op studievorm">
+            <button class="chip active" data-filter="studievorm" data-value="all">Alles</button>
+            <button class="chip" data-filter="studievorm" data-value="voltijd">Voltijd</button>
+            <button class="chip" data-filter="studievorm" data-value="deeltijd">Deeltijd</button>
+            <button class="chip" data-filter="studievorm" data-value="ad">Associate Degree (2 jr)</button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="filter-result-bar">
+        <span id="filter-count" class="filter-count">3 opleidingen worden getoond</span>
+        <button class="btn btn-ghost btn-sm" id="reset-filters">Filters wissen</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON CARDS -->
+  <section class="vergelijking-section" id="vergelijking" aria-labelledby="vergelijking-heading">
+    <div class="container">
+      <h2 id="vergelijking-heading" class="section-title">Opleidingen vergeleken</h2>
+      <p class="section-sub">Klik op een opleiding voor alle details.</p>
+
+      <div class="cards-grid" id="cards-grid">
+
+        <!-- FACILITY MANAGEMENT -->
+        <article class="opleiding-card"
+          data-id="fm"
+          data-diploma="havo vwo mbo 21plus"
+          data-salaris="3800plus"
+          data-carriere="management vastgoed events"
+          data-studievorm="voltijd deeltijd ad"
+          aria-labelledby="fm-title">
+
+          <div class="card-accent card-accent-fm"></div>
+          <header class="card-header">
+            <div class="card-badge badge-fm">FM</div>
+            <div class="card-meta">
+              <h3 id="fm-title" class="card-title">Facility Management</h3>
+              <span class="card-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Heerlen
+              </span>
+            </div>
+          </header>
+
+          <p class="card-desc">Managen, beheren en coördineren van gebouwen en omgevingen. Van hotel tot gemeente — jij runt het huishouden van een organisatie.</p>
+
+          <div class="card-stats">
+            <div class="stat">
+              <span class="stat-label">Gemiddeld salaris</span>
+              <span class="stat-value stat-highlight">€4.150 / mnd</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Startsalaris</span>
+              <span class="stat-value">±€2.800 – €3.200</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Baankansen</span>
+              <span class="stat-value stat-good">90% direct werk</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Studieduur</span>
+              <span class="stat-value">4 jaar (vwo: 3 jr)</span>
+            </div>
+          </div>
+
+          <div class="card-tags">
+            <span class="tag">Events</span>
+            <span class="tag">Vastgoed</span>
+            <span class="tag">Inkoop</span>
+            <span class="tag">Hospitality</span>
+            <span class="tag">Circulaire Economie</span>
+          </div>
+
+          <div class="card-toelating">
+            <span class="toelating-label">Toelating:</span>
+            <span class="toelating-badge">Havo</span>
+            <span class="toelating-badge">Vwo</span>
+            <span class="toelating-badge">Mbo-4</span>
+            <span class="toelating-badge">21+</span>
+          </div>
+
+          <button class="card-btn" data-target="fm" aria-expanded="false" aria-controls="detail-fm">
+            Bekijk details
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </article>
+
+        <!-- BEDRIJFSKUNDE -->
+        <article class="opleiding-card"
+          data-id="bk"
+          data-diploma="havo vwo mbo 21plus"
+          data-salaris="3200-3800"
+          data-carriere="management consultancy"
+          data-studievorm="voltijd deeltijd"
+          aria-labelledby="bk-title">
+
+          <div class="card-accent card-accent-bk"></div>
+          <header class="card-header">
+            <div class="card-badge badge-bk">BK</div>
+            <div class="card-meta">
+              <h3 id="bk-title" class="card-title">Bedrijfskunde</h3>
+              <span class="card-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Sittard
+              </span>
+            </div>
+          </header>
+
+          <p class="card-desc">Hoe functioneren organisaties en hoe kunnen ze beter presteren? Jij adviseert bedrijven met oog voor mensen, data en strategie.</p>
+
+          <div class="card-stats">
+            <div class="stat">
+              <span class="stat-label">Gemiddeld salaris</span>
+              <span class="stat-value stat-highlight">€3.750 / mnd</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Startsalaris</span>
+              <span class="stat-value">±€2.500 – €3.000</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Functies</span>
+              <span class="stat-value">Adviseur · PM · Analyst</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Studieduur</span>
+              <span class="stat-value">4 jaar</span>
+            </div>
+          </div>
+
+          <div class="card-tags">
+            <span class="tag">Strategie</span>
+            <span class="tag">Organisatieadvies</span>
+            <span class="tag">Projectmanagement</span>
+            <span class="tag">Data-analyse</span>
+            <span class="tag">HRM</span>
+          </div>
+
+          <div class="card-toelating">
+            <span class="toelating-label">Toelating:</span>
+            <span class="toelating-badge">Havo</span>
+            <span class="toelating-badge">Vwo</span>
+            <span class="toelating-badge">Mbo-4</span>
+            <span class="toelating-badge">21+</span>
+          </div>
+
+          <button class="card-btn" data-target="bk" aria-expanded="false" aria-controls="detail-bk">
+            Bekijk details
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </article>
+
+        <!-- COMMERCIËLE ECONOMIE -->
+        <article class="opleiding-card"
+          data-id="ce"
+          data-diploma="havo vwo mbo 21plus"
+          data-salaris="3200-3800"
+          data-carriere="commercieel marketing"
+          data-studievorm="voltijd"
+          aria-labelledby="ce-title">
+
+          <div class="card-accent card-accent-ce"></div>
+          <header class="card-header">
+            <div class="card-badge badge-ce">CE</div>
+            <div class="card-meta">
+              <h3 id="ce-title" class="card-title">Commerciële Economie</h3>
+              <span class="card-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Sittard
+              </span>
+            </div>
+          </header>
+
+          <p class="card-desc">Marketing, sales en de kracht van merken. Jij begrijpt hoe klanten denken en maakt strategische plannen met digitale tools.</p>
+
+          <div class="card-stats">
+            <div class="stat">
+              <span class="stat-label">Gemiddeld salaris</span>
+              <span class="stat-value stat-highlight">€3.750 / mnd</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Startsalaris</span>
+              <span class="stat-value">±€2.630 – €3.480</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Titel</span>
+              <span class="stat-value">Bachelor of Science</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Studieduur</span>
+              <span class="stat-value">4 jaar (vwo: 3 jr)</span>
+            </div>
+          </div>
+
+          <div class="card-tags">
+            <span class="tag">Marketing</span>
+            <span class="tag">Sales</span>
+            <span class="tag">Neuromarketing</span>
+            <span class="tag">Ondernemerschap</span>
+            <span class="tag">Internationaal</span>
+          </div>
+
+          <div class="card-toelating">
+            <span class="toelating-label">Toelating:</span>
+            <span class="toelating-badge">Havo</span>
+            <span class="toelating-badge">Vwo</span>
+            <span class="toelating-badge">Mbo-4</span>
+            <span class="toelating-badge">21+</span>
+          </div>
+
+          <button class="card-btn" data-target="ce" aria-expanded="false" aria-controls="detail-ce">
+            Bekijk details
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </article>
+
+      </div><!-- /cards-grid -->
+
+      <!-- EMPTY STATE -->
+      <div class="empty-state" id="empty-state" hidden>
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-text-faint)" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+        <p>Geen opleidingen gevonden voor deze filtercombinatie.<br><button class="link-btn" onclick="document.getElementById('reset-filters').click()">Wis filters</button> om opnieuw te beginnen.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DETAIL PANELS -->
+  <section class="detail-section" id="detail" aria-label="Opleidingsdetails">
+    <div class="container">
+
+      <!-- FM DETAIL -->
+      <div class="detail-panel" id="detail-fm" hidden>
+        <button class="detail-close" data-close="fm" aria-label="Sluit detailpaneel Facility Management">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="detail-header">
+          <div class="card-badge badge-fm">FM</div>
+          <div>
+            <h2 class="detail-title">Facility Management</h2>
+            <p class="detail-sub">Heerlen · Bachelor of Science · 4 jaar</p>
+          </div>
+        </div>
+
+        <div class="detail-grid">
+          <div class="detail-col">
+            <h3 class="detail-section-title">Over de opleiding</h3>
+            <p>Facility Management gaat over het managen, beheren en verzorgen van een gebouw of omgeving. Je runt het huishouden van een bedrijf — van hotel en evenement tot ziekenhuis en gemeente. Vanaf dag 1 werk je aan echte opdrachten voor echte bedrijven.</p>
+
+            <h3 class="detail-section-title">Studieopbouw</h3>
+            <ul class="detail-list">
+              <li><strong>Jaar 1:</strong> Basis: organisatie- en communicatiemanagement, gebouwkennis, begrotingen, klantreis</li>
+              <li><strong>Jaar 2:</strong> Verdieping met keuzevakken (marketing, taxatieleer, eventorganisatie), Service Design & Operations Management</li>
+              <li><strong>Jaar 3:</strong> Managementstage (6 maanden) bij een zelfgekozen bedrijf, ook internationaal mogelijk</li>
+              <li><strong>Jaar 4:</strong> Minor naar keuze + Afstudeerstage</li>
+            </ul>
+
+            <h3 class="detail-section-title">Minoren (jaar 4)</h3>
+            <div class="tags-row">
+              <span class="tag tag-lg">Event Management</span>
+              <span class="tag tag-lg">Happy Workspaces</span>
+              <span class="tag tag-lg">Circulaire Economie</span>
+              <span class="tag tag-lg">Inkoopmanagement</span>
+              <span class="tag tag-lg">Real Estate Challenges</span>
+              <span class="tag tag-lg">Makelaardij</span>
+            </div>
+          </div>
+
+          <div class="detail-col">
+            <h3 class="detail-section-title">Salaris & Carrière</h3>
+            <div class="salary-block">
+              <div class="salary-row">
+                <span>Startsalaris</span>
+                <strong>€2.800 – €3.200 / mnd</strong>
+              </div>
+              <div class="salary-row">
+                <span>Na 5 jaar</span>
+                <strong>~€3.800 – €4.200 / mnd</strong>
+              </div>
+              <div class="salary-row salary-highlight">
+                <span>Gemiddeld (FM-manager)</span>
+                <strong>€4.150 / mnd</strong>
+              </div>
+            </div>
+            <div class="salary-bar-wrap">
+              <div class="salary-bar" style="--pct: 88%"></div>
+              <span class="salary-bar-label">Relatief t.o.v. HBO-gemiddelde</span>
+            </div>
+
+            <h3 class="detail-section-title">Functies na afstuderen</h3>
+            <ul class="detail-list">
+              <li>Facilitair manager (gebouwen, overheid, zorg)</li>
+              <li>Eventmanager / locatiemanager</li>
+              <li>Inkoop- en contractmanager</li>
+              <li>Vastgoedadviseur / makelaar</li>
+              <li>Servicemanager (hospitality, stadia)</li>
+            </ul>
+
+            <h3 class="detail-section-title">Toelating</h3>
+            <div class="toelating-detail">
+              <div class="toelating-row">
+                <span class="toelating-badge">Havo</span>
+                <span>Alle profielen</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">Vwo</span>
+                <span>Alle profielen — opleiding in 3 jaar</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">Mbo-4</span>
+                <span>Niveau 4, ook Associate Degree mogelijk</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">21+</span>
+                <span>Toelatingsonderzoek (schriftelijk + vragenlijsten)</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">Deeltijd</span>
+                <span>Mogelijk met relevante werkervaring</span>
+              </div>
+            </div>
+
+            <h3 class="detail-section-title">Leerroutes</h3>
+            <ul class="detail-list">
+              <li>Bachelor voltijd (4 jaar)</li>
+              <li>Bachelor vwo-versneld (3 jaar)</li>
+              <li>Associate Degree (2 jaar, daarna doorstroom naar bachelor)</li>
+              <li>Deeltijd (met werkervaring)</li>
+            </ul>
+
+            <a href="https://www.zuyd.nl/opleidingen/facility-management" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+              Meer op zuyd.nl
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- FM VIDEO SECTION -->
+        <div class="video-section">
+          <h3 class="detail-section-title video-section-title">Video's over de opleiding</h3>
+          <div class="video-grid">
+            <a class="video-card" href="https://www.youtube.com/watch?v=8W1mVelNVmI" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/8W1mVelNVmI/mqdefault.jpg" alt="Over de opleiding FM – MECC Maastricht" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">3:11</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Over de opleiding</span>
+                <p class="video-title">FM in de praktijk bij MECC Maastricht</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=d0YnZmRHOJk" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/d0YnZmRHOJk/mqdefault.jpg" alt="Alumnus FM bij Zuyderland" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">4:07</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Alumnus aan het woord</span>
+                <p class="video-title">Alumnus Dirk als FM'er bij Zuyderland</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=cGjMkLFs2Z8" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/cGjMkLFs2Z8/mqdefault.jpg" alt="Deeltijd Facility Management Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">7:31</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Studievorm: Deeltijd</span>
+                <p class="video-title">Deeltijdopleiding FM uitgelegd</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=x1CcgG1V2TE" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/x1CcgG1V2TE/mqdefault.jpg" alt="Q&A Facility Management Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">2:48</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Q&amp;A</span>
+                <p class="video-title">Veelgestelde vragen over FM</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BK DETAIL -->
+      <div class="detail-panel" id="detail-bk" hidden>
+        <button class="detail-close" data-close="bk" aria-label="Sluit detailpaneel Bedrijfskunde">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="detail-header">
+          <div class="card-badge badge-bk">BK</div>
+          <div>
+            <h2 class="detail-title">Bedrijfskunde</h2>
+            <p class="detail-sub">Sittard · Bachelor of Business Administration · 4 jaar</p>
+          </div>
+        </div>
+
+        <div class="detail-grid">
+          <div class="detail-col">
+            <h3 class="detail-section-title">Over de opleiding</h3>
+            <p>Bij de richting Bedrijfskunde (onderdeel van Business Studies) leer je hoe organisaties functioneren en hoe ze beter kunnen presteren. Je adviseert bedrijven met oog voor mensen, data en strategische groei. Jij ziet wat beter kan — en je krijgt mensen mee in de verandering.</p>
+
+            <h3 class="detail-section-title">Studieopbouw</h3>
+            <ul class="detail-list">
+              <li><strong>Jaar 1:</strong> Management, economie, data-analyse, organisatiestructuren, financiële rapportages, markttrends</li>
+              <li><strong>Jaar 2:</strong> Strategisch management, organisatieverandering, procesoptimalisatie, projectleiding, teammanagement</li>
+              <li><strong>Jaar 3:</strong> Stage (6 maanden) bij een bedrijf — marktanalyse of procesverbetering als concrete opdracht</li>
+              <li><strong>Jaar 4:</strong> Strategische vraagstukken, duurzame groei, data-gedreven besluitvorming + afstudeerstage</li>
+            </ul>
+
+            <h3 class="detail-section-title">Vakgebieden</h3>
+            <div class="tags-row">
+              <span class="tag tag-lg">Strategie</span>
+              <span class="tag tag-lg">Organisatieadvies</span>
+              <span class="tag tag-lg">Projectmanagement</span>
+              <span class="tag tag-lg">Data-analyse</span>
+              <span class="tag tag-lg">HRM (keuze)</span>
+              <span class="tag tag-lg">Verandermanagement</span>
+            </div>
+          </div>
+
+          <div class="detail-col">
+            <h3 class="detail-section-title">Salaris & Carrière</h3>
+            <div class="salary-block">
+              <div class="salary-row">
+                <span>Startsalaris</span>
+                <strong>€2.500 – €3.000 / mnd</strong>
+              </div>
+              <div class="salary-row">
+                <span>Na 5 jaar</span>
+                <strong>~€3.400 – €4.000 / mnd</strong>
+              </div>
+              <div class="salary-row salary-highlight">
+                <span>Gemiddeld (Bedrijfskunde)</span>
+                <strong>€3.750 / mnd</strong>
+              </div>
+            </div>
+            <div class="salary-bar-wrap">
+              <div class="salary-bar" style="--pct: 76%"></div>
+              <span class="salary-bar-label">Relatief t.o.v. HBO-gemiddelde</span>
+            </div>
+
+            <h3 class="detail-section-title">Functies na afstuderen</h3>
+            <ul class="detail-list">
+              <li>Organisatieadviseur / management consultant</li>
+              <li>Business analyst</li>
+              <li>Projectmanager</li>
+              <li>Lijnmanager / teamleider</li>
+              <li>HR-adviseur (bij keuze voor HRM-richting)</li>
+            </ul>
+
+            <h3 class="detail-section-title">Toelating</h3>
+            <div class="toelating-detail">
+              <div class="toelating-row">
+                <span class="toelating-badge">Havo</span>
+                <span>Alle profielen</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">Vwo</span>
+                <span>Alle profielen</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">Mbo-4</span>
+                <span>Niveau 4 diploma vereist</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">21+</span>
+                <span>Toelatingsassessment aanvragen</span>
+              </div>
+            </div>
+
+            <h3 class="detail-section-title">Leerroutes</h3>
+            <ul class="detail-list">
+              <li>Bachelor voltijd (4 jaar)</li>
+              <li>Deeltijd mogelijk</li>
+              <li>Richting Bedrijfskunde of HRM (keuze in opleiding)</li>
+            </ul>
+
+            <a href="https://www.zuyd.nl/opleidingen/business-studies/business-management" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+              Meer op zuyd.nl
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- BK VIDEO SECTION -->
+        <div class="video-section">
+          <h3 class="detail-section-title video-section-title">Video's over de opleiding</h3>
+          <div class="video-grid">
+            <a class="video-card" href="https://www.youtube.com/watch?v=hIDyKX0br_4" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/hIDyKX0br_4/mqdefault.jpg" alt="Over de opleiding Business Studies Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">2:55</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Over de opleiding</span>
+                <p class="video-title">Wat is Business Studies / Bedrijfskunde?</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=auacrUxqJIw" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/auacrUxqJIw/mqdefault.jpg" alt="Afgestudeerd Business Studies Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">3:03</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Afgestudeerd &amp; nu?</span>
+                <p class="video-title">Wat doe je na Bedrijfskunde?</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=4NvqcaObcgw" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/4NvqcaObcgw/mqdefault.jpg" alt="Docent aan het woord Business Studies Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">5:54</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Docent aan het woord</span>
+                <p class="video-title">Docent vertelt over het onderwijs</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=8PZ-JGSKPjI" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/8PZ-JGSKPjI/mqdefault.jpg" alt="Student stage Londen Business Studies Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">4:27</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Stage &amp; internationaal</span>
+                <p class="video-title">Student over stage in Londen</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CE DETAIL -->
+      <div class="detail-panel" id="detail-ce" hidden>
+        <button class="detail-close" data-close="ce" aria-label="Sluit detailpaneel Commerciële Economie">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="detail-header">
+          <div class="card-badge badge-ce">CE</div>
+          <div>
+            <h2 class="detail-title">Commerciële Economie</h2>
+            <p class="detail-sub">Sittard · Bachelor of Science · 4 jaar</p>
+          </div>
+        </div>
+
+        <div class="detail-grid">
+          <div class="detail-col">
+            <h3 class="detail-section-title">Over de opleiding</h3>
+            <p>Bij Commerciële Economie draait het om marketing, sales en de kracht van merken. Je ontdekt hoe klanten denken en hoe je hun keuzes kunt beïnvloeden. Je werkt aan ideeën die goed zijn voor de klant, het bedrijf én de samenleving, met slimme digitale tools.</p>
+
+            <h3 class="detail-section-title">Studieopbouw</h3>
+            <ul class="detail-list">
+              <li><strong>Jaar 1:</strong> Rollen van marketeer, sales- & accountmanager en ondernemer. Marketing, consumentengedrag, data-onderzoek</li>
+              <li><strong>Jaar 2:</strong> Eigen Student Company starten en écht verkopen; strategische internationale marketing als consultant</li>
+              <li><strong>Jaar 3:</strong> 2 keuzevakken (neuromarketing, accountmanagement, premaster, etc.) + stage (NL of buitenland)</li>
+              <li><strong>Jaar 4:</strong> Communities met echte opdrachtgevers + afstudeerstage (6 maanden)</li>
+            </ul>
+
+            <h3 class="detail-section-title">Keuzevakken & Minoren</h3>
+            <div class="tags-row">
+              <span class="tag tag-lg">Neuromarketing</span>
+              <span class="tag tag-lg">Accountmanagement</span>
+              <span class="tag tag-lg">Premaster (Uni Maastricht)</span>
+              <span class="tag tag-lg">Internationaal keuzevak</span>
+              <span class="tag tag-lg">Andere opleiding</span>
+            </div>
+          </div>
+
+          <div class="detail-col">
+            <h3 class="detail-section-title">Salaris & Carrière</h3>
+            <div class="salary-block">
+              <div class="salary-row">
+                <span>Startsalaris</span>
+                <strong>€2.630 – €3.480 / mnd</strong>
+              </div>
+              <div class="salary-row">
+                <span>Na 5 jaar</span>
+                <strong>~€3.800 / mnd</strong>
+              </div>
+              <div class="salary-row salary-highlight">
+                <span>Gemiddeld (Com. Economie)</span>
+                <strong>€3.750 / mnd</strong>
+              </div>
+            </div>
+            <div class="salary-bar-wrap">
+              <div class="salary-bar" style="--pct: 76%"></div>
+              <span class="salary-bar-label">Relatief t.o.v. HBO-gemiddelde</span>
+            </div>
+
+            <h3 class="detail-section-title">Functies na afstuderen</h3>
+            <ul class="detail-list">
+              <li>Marketeer / brand manager</li>
+              <li>Sales- en accountmanager</li>
+              <li>Marketingcommunicatiemedewerker</li>
+              <li>Ondernemer / zzp'er</li>
+              <li>Commercieel directeur (na doorgroei)</li>
+            </ul>
+
+            <h3 class="detail-section-title">Toelating</h3>
+            <div class="toelating-detail">
+              <div class="toelating-row">
+                <span class="toelating-badge">Havo</span>
+                <span>Alle profielen</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">Vwo</span>
+                <span>Alle profielen — opleiding in 3 jaar mogelijk</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">Mbo-4</span>
+                <span>Niveau 4 diploma vereist</span>
+              </div>
+              <div class="toelating-row">
+                <span class="toelating-badge">21+</span>
+                <span>Toelatingsassessment: schriftelijk + gesprek (contact ce@zuyd.nl)</span>
+              </div>
+            </div>
+
+            <h3 class="detail-section-title">Leerroutes</h3>
+            <ul class="detail-list">
+              <li>Bachelor voltijd (4 jaar)</li>
+              <li>Vwo-versneld traject (3 jaar)</li>
+              <li>Premaster als keuzevak → directe master aan Universiteit Maastricht</li>
+            </ul>
+
+            <a href="https://www.zuyd.nl/opleidingen/commerciele-economie" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+              Meer op zuyd.nl
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- CE VIDEO SECTION -->
+        <div class="video-section">
+          <h3 class="detail-section-title video-section-title">Video's over de opleiding</h3>
+          <div class="video-grid">
+            <a class="video-card" href="https://www.youtube.com/watch?v=Pa-1pk6IEUs" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/Pa-1pk6IEUs/mqdefault.jpg" alt="Over de opleiding Commerciële Economie Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">2:56</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Over de opleiding</span>
+                <p class="video-title">Wat is Commerciële Economie bij Zuyd?</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=s-hgKCUwKj8" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/s-hgKCUwKj8/mqdefault.jpg" alt="Alles over CE Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">27:27</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Uitgebreide presentatie</span>
+                <p class="video-title">Alles wat je wil weten over CE</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=sv3vzEbhMPA" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/sv3vzEbhMPA/mqdefault.jpg" alt="Afgestudeerd Commerciële Economie Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">2:39</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Afgestudeerd &amp; nu?</span>
+                <p class="video-title">Wat doe je na Commerciële Economie?</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+            <a class="video-card" href="https://www.youtube.com/watch?v=2Y2_pspkRYY" target="_blank" rel="noopener noreferrer">
+              <div class="video-thumb">
+                <img src="https://img.youtube.com/vi/2Y2_pspkRYY/mqdefault.jpg" alt="Student aan het woord CE Zuyd" loading="lazy">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg>
+                </div>
+                <span class="video-duration">6:45</span>
+              </div>
+              <div class="video-info">
+                <span class="video-tag">Student aan het woord</span>
+                <p class="video-title">Student vertelt over haar ervaring</p>
+                <span class="video-channel">Zuyd Hogeschool</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SALARY COMPARISON TABLE -->
+  <section class="table-section" aria-labelledby="table-heading">
+    <div class="container">
+      <h2 id="table-heading" class="section-title">Snelle vergelijking</h2>
+      <p class="section-sub">Alle kerncijfers en kenmerken naast elkaar.</p>
+
+      <div class="table-wrap" role="region" aria-label="Vergelijkingstabel opleidingen" tabindex="0">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th scope="col">Kenmerk</th>
+              <th scope="col" class="th-fm">
+                <span class="card-badge badge-fm">FM</span> Facility Management
+              </th>
+              <th scope="col" class="th-bk">
+                <span class="card-badge badge-bk">BK</span> Bedrijfskunde
+              </th>
+              <th scope="col" class="th-ce">
+                <span class="card-badge badge-ce">CE</span> Com. Economie
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Locatie</td>
+              <td>Heerlen</td>
+              <td>Sittard</td>
+              <td>Sittard</td>
+            </tr>
+            <tr>
+              <td>Studieduur</td>
+              <td>4 jr (vwo: 3 jr)</td>
+              <td>4 jaar</td>
+              <td>4 jr (vwo: 3 jr)</td>
+            </tr>
+            <tr>
+              <td>Associate Degree</td>
+              <td class="cell-yes">✓ Ja (2 jr)</td>
+              <td class="cell-no">—</td>
+              <td class="cell-no">—</td>
+            </tr>
+            <tr>
+              <td>Deeltijd</td>
+              <td class="cell-yes">✓ Ja</td>
+              <td class="cell-yes">✓ Ja</td>
+              <td class="cell-no">—</td>
+            </tr>
+            <tr>
+              <td>Toelating Havo</td>
+              <td class="cell-yes">✓ Alle profielen</td>
+              <td class="cell-yes">✓ Alle profielen</td>
+              <td class="cell-yes">✓ Alle profielen</td>
+            </tr>
+            <tr>
+              <td>Toelating Mbo-4</td>
+              <td class="cell-yes">✓ Ja</td>
+              <td class="cell-yes">✓ Ja</td>
+              <td class="cell-yes">✓ Ja</td>
+            </tr>
+            <tr>
+              <td>Toelating 21+</td>
+              <td class="cell-yes">✓ Test</td>
+              <td class="cell-yes">✓ Test</td>
+              <td class="cell-yes">✓ Test</td>
+            </tr>
+            <tr>
+              <td>Startsalaris</td>
+              <td>€2.800 – €3.200</td>
+              <td>€2.500 – €3.000</td>
+              <td>€2.630 – €3.480</td>
+            </tr>
+            <tr>
+              <td>Gemiddeld salaris</td>
+              <td class="cell-best">€4.150 / mnd</td>
+              <td>€3.750 / mnd</td>
+              <td>€3.750 / mnd</td>
+            </tr>
+            <tr>
+              <td>Baankansen</td>
+              <td class="cell-best">90% direct werk</td>
+              <td>Hoog</td>
+              <td>Hoog</td>
+            </tr>
+            <tr>
+              <td>Internationale stage</td>
+              <td class="cell-yes">✓ Mogelijk</td>
+              <td class="cell-yes">✓ Mogelijk</td>
+              <td class="cell-yes">✓ Mogelijk</td>
+            </tr>
+            <tr>
+              <td>Premaster / doorstroom WO</td>
+              <td class="cell-no">—</td>
+              <td class="cell-partial">Gedeeltelijk</td>
+              <td class="cell-yes">✓ Ja (Uni Maastricht)</td>
+            </tr>
+            <tr>
+              <td>Collegegeld 2026/27</td>
+              <td>~€2.694 wettelijk</td>
+              <td>~€2.694 wettelijk</td>
+              <td>~€2.694 wettelijk</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       KEUZEHULP — 15-vragen quiz
+       ============================================================ -->
+  <section class="quiz-section" id="keuzehulp" aria-labelledby="quiz-heading">
+    <div class="container">
+
+      <!-- INTRO PANEL -->
+      <div class="quiz-intro" id="quiz-intro">
+        <div class="quiz-intro-badge">Keuzehulp</div>
+        <h2 id="quiz-heading" class="section-title">Ontdek jouw ideale opleiding</h2>
+        <p class="section-sub">Beantwoord 15 korte vragen over jouw interesses, werkstijl en situatie. Je krijgt daarna een persoonlijk advies met procentuele match per opleiding — inclusief studievorm.</p>
+        <div class="quiz-intro-meta">
+          <div class="quiz-meta-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>~3 minuten</span>
+          </div>
+          <div class="quiz-meta-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <span>15 meerkeuzevragen</span>
+          </div>
+          <div class="quiz-meta-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span>Geen registratie nodig</span>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-quiz-start" id="quiz-start-btn">
+          Start de keuzehulp
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+
+      <!-- QUIZ PANEL -->
+      <div class="quiz-panel" id="quiz-panel" hidden>
+
+        <!-- Progress bar -->
+        <div class="quiz-progress-wrap">
+          <div class="quiz-progress-bar">
+            <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:0%"></div>
+          </div>
+          <span class="quiz-progress-label" id="quiz-progress-label">Vraag 1 van 15</span>
+        </div>
+
+        <!-- Question display -->
+        <div class="quiz-question-wrap" id="quiz-question-wrap">
+          <!-- injected by JS -->
+        </div>
+
+        <!-- Navigation buttons -->
+        <div class="quiz-nav">
+          <button class="btn btn-ghost" id="quiz-prev-btn" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            Vorige
+          </button>
+          <button class="btn btn-primary" id="quiz-next-btn" disabled>
+            Volgende
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+      </div><!-- /quiz-panel -->
+
+      <!-- RESULTS PANEL -->
+      <div class="quiz-results" id="quiz-results" hidden>
+
+        <div class="results-header">
+          <div class="results-confetti" aria-hidden="true">🎓</div>
+          <h3 class="results-title">Jouw resultaat</h3>
+          <p class="results-sub" id="results-summary">Op basis van jouw antwoorden sluit deze opleiding het beste bij jou aan.</p>
+        </div>
+
+        <!-- WINNER CARD -->
+        <div class="results-winner" id="results-winner">
+          <!-- injected by JS -->
+        </div>
+
+        <!-- ALL SCORES -->
+        <div class="results-bars" id="results-bars">
+          <h4 class="results-bars-title">Volledige match per opleiding &amp; studievorm</h4>
+          <!-- injected by JS -->
+        </div>
+
+        <!-- DIMENSION BREAKDOWN -->
+        <div class="results-dimensions" id="results-dimensions">
+          <h4 class="results-bars-title">Waarop scoorde jij hoog?</h4>
+          <div class="dimension-grid" id="dimension-grid">
+            <!-- injected by JS -->
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="results-cta-row">
+          <button class="btn btn-ghost" id="quiz-restart-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.5"/></svg>
+            Opnieuw doen
+          </button>
+          <a href="#vergelijking" class="btn btn-primary">
+            Bekijk volledige vergelijking
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </div>
+
+      </div><!-- /quiz-results -->
+
+    </div>
+  </section>
+
+  <section class="keuze-section" aria-labelledby="keuze-heading">
+    <div class="container">
+      <div class="keuze-inner">
+        <h2 id="keuze-heading" class="section-title">Weet je nog niet zeker welke opleiding past?</h2>
+        <p>Zuyd biedt proefstudeer­dagen, open dagen en persoonlijke studiekeuze­checks. Neem contact op voor een adviesgesprek.</p>
+        <div class="keuze-contacts">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Facility Management</div>
+              <a href="mailto:facilitymanagement@zuyd.nl" class="contact-value">facilitymanagement@zuyd.nl</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Commerciële Economie</div>
+              <a href="mailto:ce@zuyd.nl" class="contact-value">ce@zuyd.nl</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.92 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.82 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.94-1.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Zuyd algemeen</div>
+              <a href="tel:0464207070" class="contact-value">046-4207070</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-disclaimer">Salarisgegevens zijn schattingen gebaseerd op <a href="https://www.manpower.nl/nl/kenniscentrum/blogs/2024/09/06/gemiddeld-salaris-hbo" target="_blank" rel="noopener noreferrer">Manpower (2024)</a>, <a href="https://opleiding.com/opleiding/hbo-opleiding-commerciele-economie/" target="_blank" rel="noopener noreferrer">Opleiding.com</a> en de <a href="https://www.zuyd.nl" target="_blank" rel="noopener noreferrer">officiële Zuyd-website</a>. Controleer altijd de actuele informatie op zuyd.nl.</p>
+      <p class="footer-credit">
+        <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
